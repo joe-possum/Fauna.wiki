@@ -3,4 +3,5 @@
 * [[Amphibians]]
 * [[Reptiles]]
 * [[Mammals]]
+* [[Insects]]
 
